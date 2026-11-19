@@ -1,6 +1,8 @@
 package com.example.habittracker
 
+import android.content.Intent
 import android.os.Bundle
+import android.os.Looper
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -16,5 +18,11 @@ class SplashScreenActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        val handler = android.os.Handler(Looper.getMainLooper())
+
+        handler.postDelayed({
+            val i = Intent(this, MainActivity::class.java)
+            startActivity(i)
+        }, 5000)
     }
 }
