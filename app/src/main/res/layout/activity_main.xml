@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         android:background="@color/green"
         android:padding="15dp"
-        android:text="LifeUp!"
+        android:text="Life Up!"
         android:textAlignment="center"
         android:textColor="@color/white"
         android:textSize="35sp"
