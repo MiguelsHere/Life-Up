@@ -8,7 +8,7 @@
     tools:context=".TodoActivity">
 
     <TextView
-        android:id="@+id/title"
+        android:id="@+id/tvTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/green"
@@ -25,15 +25,14 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/title">
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle">
 
         <LinearLayout
-            android:id="@+id/checklist"
+            android:id="@+id/llChecklist"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:paddingLeft="10dp">
-            
 
         </LinearLayout>
     </ScrollView>
@@ -46,11 +45,11 @@
         android:hint="Ex. Limpar Quarto"
         android:textSize="18sp"
         android:visibility="invisible"
-        app:layout_constraintBottom_toTopOf="@+id/add"
+        app:layout_constraintBottom_toTopOf="@+id/btAdd"
         app:layout_constraintStart_toStartOf="parent" />
 
     <Button
-        android:id="@+id/plus"
+        android:id="@+id/btPlus"
         android:layout_width="wrap_content"
         android:layout_height="40dp"
         android:layout_margin="10dp"
@@ -59,11 +58,11 @@
         android:textSize="18sp"
         android:textStyle="bold"
         android:visibility="invisible"
-        app:layout_constraintBottom_toTopOf="@+id/back"
+        app:layout_constraintBottom_toTopOf="@+id/btBack"
         app:layout_constraintStart_toEndOf="@+id/etName" />
 
     <Button
-        android:id="@+id/add"
+        android:id="@+id/btAdd"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginLeft="10dp"
@@ -75,7 +74,7 @@
         app:layout_constraintStart_toStartOf="parent" />
 
     <Button
-        android:id="@+id/delete"
+        android:id="@+id/btDelete"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="10dp"
@@ -83,11 +82,11 @@
         android:text="Apagar Feitos"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toStartOf="@+id/back"
-        app:layout_constraintStart_toEndOf="@+id/add" />
+        app:layout_constraintEnd_toStartOf="@+id/btBack"
+        app:layout_constraintStart_toEndOf="@+id/btAdd" />
 
     <Button
-        android:id="@+id/back"
+        android:id="@+id/btBack"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginRight="10dp"

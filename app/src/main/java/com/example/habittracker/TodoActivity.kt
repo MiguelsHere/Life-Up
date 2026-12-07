@@ -25,16 +25,16 @@ class TodoActivity : AppCompatActivity() {
             insets
         }
 
-        binding.add.setOnClickListener {
+        binding.btAdd.setOnClickListener {
             binding.etName.visibility = View.VISIBLE
-            binding.plus.visibility = View.VISIBLE
+            binding.btPlus.visibility = View.VISIBLE
         }
 
-        binding.plus.setOnClickListener {
+        binding.btPlus.setOnClickListener {
             val task = binding.etName.text.toString().trim()
 
             if (task.isNotEmpty()) {
-                binding.checklist.addView(CheckBox(this).apply {   // in a Fragment use requireContext()
+                binding.llChecklist.addView(CheckBox(this).apply {   // in a Fragment use requireContext()
                     text = task
                     textSize = 20f
                 })
@@ -44,11 +44,11 @@ class TodoActivity : AppCompatActivity() {
             binding.etName.text.clear()
 
             binding.etName.visibility = View.INVISIBLE
-            binding.plus.visibility = View.INVISIBLE
+            binding.btPlus.visibility = View.INVISIBLE
         }
 
 
-        binding.back.setOnClickListener {
+        binding.btBack.setOnClickListener {
             val i = Intent(this, MainActivity::class.java)
             startActivity(i)
         }

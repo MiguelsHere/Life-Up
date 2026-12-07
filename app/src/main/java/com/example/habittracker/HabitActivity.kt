@@ -22,12 +22,12 @@ class HabitActivity : AppCompatActivity() {
             insets
         }
 
-        binding.alter.setOnClickListener {
+        binding.btAlter.setOnClickListener {
             val i = Intent(this, AddHabitActivity::class.java)
             startActivity(i)
         }
 
-        binding.back.setOnClickListener {
+        binding.btBack.setOnClickListener {
             val i = Intent(this, MainActivity::class.java)
             startActivity(i)
         }
