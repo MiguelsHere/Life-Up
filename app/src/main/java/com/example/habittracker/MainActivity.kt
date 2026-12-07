@@ -1,5 +1,6 @@
 package com.example.habittracker
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -19,6 +20,16 @@ class MainActivity : AppCompatActivity() {
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
+        }
+
+        binding.Todo.setOnClickListener {
+            val i = Intent(this, TodoActivity::class.java)
+            startActivity(i)
+        }
+
+        binding.habits.setOnClickListener {
+            val i = Intent(this, HabitActivity::class.java)
+            startActivity(i)
         }
     }
 }
